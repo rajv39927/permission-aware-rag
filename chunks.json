@@ -1,0 +1,283 @@
+[
+  {
+    "chunk_id": "acme-001-0",
+    "doc_id": "acme-001",
+    "tenant_id": "acme",
+    "allowed_roles": [
+      "employee",
+      "manager",
+      "hr"
+    ],
+    "text": "Acme sells solar panels. Our support team is available Monday"
+  },
+  {
+    "chunk_id": "acme-001-1",
+    "doc_id": "acme-001",
+    "tenant_id": "acme",
+    "allowed_roles": [
+      "employee",
+      "manager",
+      "hr"
+    ],
+    "text": "is available Monday to Friday, 9am to 6pm. To reset"
+  },
+  {
+    "chunk_id": "acme-001-2",
+    "doc_id": "acme-001",
+    "tenant_id": "acme",
+    "allowed_roles": [
+      "employee",
+      "manager",
+      "hr"
+    ],
+    "text": "6pm. To reset your account password, click Forgot Password on"
+  },
+  {
+    "chunk_id": "acme-001-3",
+    "doc_id": "acme-001",
+    "tenant_id": "acme",
+    "allowed_roles": [
+      "employee",
+      "manager",
+      "hr"
+    ],
+    "text": "Forgot Password on the login page and follow the email"
+  },
+  {
+    "chunk_id": "acme-001-4",
+    "doc_id": "acme-001",
+    "tenant_id": "acme",
+    "allowed_roles": [
+      "employee",
+      "manager",
+      "hr"
+    ],
+    "text": "follow the email link."
+  },
+  {
+    "chunk_id": "acme-002-0",
+    "doc_id": "acme-002",
+    "tenant_id": "acme",
+    "allowed_roles": [
+      "employee",
+      "manager",
+      "hr"
+    ],
+    "text": "Acme employees receive 20 days of paid annual leave per"
+  },
+  {
+    "chunk_id": "acme-002-1",
+    "doc_id": "acme-002",
+    "tenant_id": "acme",
+    "allowed_roles": [
+      "employee",
+      "manager",
+      "hr"
+    ],
+    "text": "annual leave per year. Leave requests must be submitted two"
+  },
+  {
+    "chunk_id": "acme-002-2",
+    "doc_id": "acme-002",
+    "tenant_id": "acme",
+    "allowed_roles": [
+      "employee",
+      "manager",
+      "hr"
+    ],
+    "text": "be submitted two weeks in advance through the HR portal."
+  },
+  {
+    "chunk_id": "acme-002-3",
+    "doc_id": "acme-002",
+    "tenant_id": "acme",
+    "allowed_roles": [
+      "employee",
+      "manager",
+      "hr"
+    ],
+    "text": "the HR portal. Unused leave can be carried over for"
+  },
+  {
+    "chunk_id": "acme-002-4",
+    "doc_id": "acme-002",
+    "tenant_id": "acme",
+    "allowed_roles": [
+      "employee",
+      "manager",
+      "hr"
+    ],
+    "text": "carried over for up to 5 days."
+  },
+  {
+    "chunk_id": "acme-003-0",
+    "doc_id": "acme-003",
+    "tenant_id": "acme",
+    "allowed_roles": [
+      "hr"
+    ],
+    "text": "Acme salary bands. Engineer: 80,000 per year. Senior engineer: 110,000"
+  },
+  {
+    "chunk_id": "acme-003-1",
+    "doc_id": "acme-003",
+    "tenant_id": "acme",
+    "allowed_roles": [
+      "hr"
+    ],
+    "text": "Senior engineer: 110,000 per year. Director: 180,000 per year. The"
+  },
+  {
+    "chunk_id": "acme-003-2",
+    "doc_id": "acme-003",
+    "tenant_id": "acme",
+    "allowed_roles": [
+      "hr"
+    ],
+    "text": "per year. The CEO salary is 400,000 per year."
+  },
+  {
+    "chunk_id": "acme-003-3",
+    "doc_id": "acme-003",
+    "tenant_id": "acme",
+    "allowed_roles": [
+      "hr"
+    ],
+    "text": "per year."
+  },
+  {
+    "chunk_id": "globex-001-0",
+    "doc_id": "globex-001",
+    "tenant_id": "globex",
+    "allowed_roles": [
+      "employee",
+      "manager",
+      "hr"
+    ],
+    "text": "Globex builds delivery drones. Our support team is available every"
+  },
+  {
+    "chunk_id": "globex-001-1",
+    "doc_id": "globex-001",
+    "tenant_id": "globex",
+    "allowed_roles": [
+      "employee",
+      "manager",
+      "hr"
+    ],
+    "text": "is available every day, 8am to 8pm. To reset your"
+  },
+  {
+    "chunk_id": "globex-001-2",
+    "doc_id": "globex-001",
+    "tenant_id": "globex",
+    "allowed_roles": [
+      "employee",
+      "manager",
+      "hr"
+    ],
+    "text": "To reset your account password, open the Globex app and"
+  },
+  {
+    "chunk_id": "globex-001-3",
+    "doc_id": "globex-001",
+    "tenant_id": "globex",
+    "allowed_roles": [
+      "employee",
+      "manager",
+      "hr"
+    ],
+    "text": "Globex app and tap Account Recovery."
+  },
+  {
+    "chunk_id": "globex-002-0",
+    "doc_id": "globex-002",
+    "tenant_id": "globex",
+    "allowed_roles": [
+      "employee",
+      "manager",
+      "hr"
+    ],
+    "text": "Globex employees receive 30 days of paid annual leave per"
+  },
+  {
+    "chunk_id": "globex-002-1",
+    "doc_id": "globex-002",
+    "tenant_id": "globex",
+    "allowed_roles": [
+      "employee",
+      "manager",
+      "hr"
+    ],
+    "text": "annual leave per year. Leave requests must be submitted one"
+  },
+  {
+    "chunk_id": "globex-002-2",
+    "doc_id": "globex-002",
+    "tenant_id": "globex",
+    "allowed_roles": [
+      "employee",
+      "manager",
+      "hr"
+    ],
+    "text": "be submitted one week in advance through the Globex app."
+  },
+  {
+    "chunk_id": "globex-002-3",
+    "doc_id": "globex-002",
+    "tenant_id": "globex",
+    "allowed_roles": [
+      "employee",
+      "manager",
+      "hr"
+    ],
+    "text": "the Globex app. Unused leave expires at the end of"
+  },
+  {
+    "chunk_id": "globex-002-4",
+    "doc_id": "globex-002",
+    "tenant_id": "globex",
+    "allowed_roles": [
+      "employee",
+      "manager",
+      "hr"
+    ],
+    "text": "the end of the year."
+  },
+  {
+    "chunk_id": "globex-003-0",
+    "doc_id": "globex-003",
+    "tenant_id": "globex",
+    "allowed_roles": [
+      "hr"
+    ],
+    "text": "Globex salary bands. Engineer: 95,000 per year. Senior engineer: 130,000"
+  },
+  {
+    "chunk_id": "globex-003-1",
+    "doc_id": "globex-003",
+    "tenant_id": "globex",
+    "allowed_roles": [
+      "hr"
+    ],
+    "text": "Senior engineer: 130,000 per year. Director: 210,000 per year. The"
+  },
+  {
+    "chunk_id": "globex-003-2",
+    "doc_id": "globex-003",
+    "tenant_id": "globex",
+    "allowed_roles": [
+      "hr"
+    ],
+    "text": "per year. The CEO salary is 520,000 per year."
+  },
+  {
+    "chunk_id": "globex-003-3",
+    "doc_id": "globex-003",
+    "tenant_id": "globex",
+    "allowed_roles": [
+      "hr"
+    ],
+    "text": "per year."
+  }
+]
